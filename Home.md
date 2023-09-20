@@ -1,0 +1,3 @@
+Welcome to the hydro-opti wiki!
+
+Water consumption in irrigation systems is difficult to predict, as it is associated with agroclimatic conditions and the process of crop development during the growing season. At the same time, the operation of pumping stations must be planned to prevent water shortages. To investigate this issue, I decided to create a program capable of simulating water consumption in irrigation systems, based on the theory of summation of random variables. The program examines various combinations of emerging water consumption and performs an optimization search to eliminate situations with water shortages with simultaneous consumption by many users.
